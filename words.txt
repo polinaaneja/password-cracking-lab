@@ -1,0 +1,9 @@
+1234
+password
+123456
+qwerty
+football
+letmein
+admin
+welcome
+ExamplePassword123

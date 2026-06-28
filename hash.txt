@@ -1,0 +1,1 @@
+$6$example_salt$example_hash_generated_for_documentation
